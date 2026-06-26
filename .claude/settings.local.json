@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python ReActAgent.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python ReActAgent.py)",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"from tool import ToolError, ToolParameter, Tool, ToolRegistry; print\\('OK: tool package import success'\\); print\\('Classes:', ToolError, ToolParameter, Tool, ToolRegistry\\)\")",
+      "Bash(python -c \"from tool import Tool, ToolParameter, ToolRegistry, ToolError; print\\('import OK'\\); r = ToolRegistry\\(\\); print\\(repr\\(r\\)\\); r.register_function\\('test', 'desc', lambda **kw: 'ok', parameters={'type':'object','properties':{'x':{'type':'string'}},'required':['x']}\\); print\\('validate missing:', r.validate\\('test', {}\\)\\); print\\('validate ok:', r.validate\\('test', {'x':'1'}\\)\\); print\\('validate extra:', r.validate\\('test', {'x':'1','y':'2'}\\)\\); print\\('names:', r.names\\)\")"
+    ]
+  }
+}
